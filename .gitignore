@@ -2,5 +2,5 @@ illinois-doc-labeled-faces-dataset/
 cropped/
 .AIEngineer/
 wandb/
-*.pt
+
 *.zip
